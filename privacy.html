@@ -20,7 +20,7 @@
 <body>
 <main>
 <h1>EcoShift</h1>
-<p class="updated">Ultimo aggiornamento / Last updated: 02/11/2026</p>
+<p class="updated">Ultimo aggiornamento / Last updated: 17/11/2026</p>
 <nav><a href="#it">Italiano</a><a href="#en">English</a></nav>
 
 <section id="it" lang="it">
@@ -37,8 +37,9 @@ personali per sé. Sul telefono salva soltanto i progressi di gioco (livelli
 completati, stelle, monete, vite, edifici, missioni e Città del giorno
 giocate) e le preferenze. Questi dati non vengono inviati a noi né ad altri:
 puoi cancellarli in qualsiasi momento con “Azzera i progressi” nelle
-impostazioni del gioco, oppure disinstallando l'app. Fa eccezione solo il
-Derby delle città, se scegli di parteciparvi (vedi sotto).</p>
+impostazioni del gioco, oppure disinstallando l'app. Fanno eccezione solo il
+Derby delle città, se scegli di parteciparvi, e le notifiche delle sfide, se
+le attivi (vedi sotto).</p>
 
 <h3>Condivisioni e sfide</h3>
 <p>Quando condividi un risultato, una sfida a un amico o la cartolina della
@@ -46,6 +47,11 @@ tua città, il testo o l'immagine passa all'app che scegli tu (WhatsApp,
 Telegram e le altre) tramite la condivisione di Android: EcoShift non riceve
 nulla. Un codice sfida contiene solo il livello, il seme della partita, il
 punteggio e le stelle.</p>
+<p>Se la sfida che ricevi è stata mandata con le notifiche attive, il suo
+link contiene anche un riferimento casuale. Quando la accetti e quando finisci
+la partita, l'app lo comunica al server di EcoShift, insieme al tuo punteggio
+e alle stelle, così il tuo amico riceve una notifica. Non viene inviato
+nient'altro che ti riguardi.</p>
 
 <h3>Derby delle città (facoltativo)</h3>
 <p>Il Derby è una classifica dei comuni, delle regioni e delle nazioni basata
@@ -73,6 +79,35 @@ elimina i miei dati</em>: il server cancella subito il codice, la squadra e i
 risultati. Se non giochi per 13 mesi, i tuoi dati del Derby vengono cancellati
 automaticamente. Le copie di sicurezza giornaliere del server, conservate per
 14 giorni, possono contenere questi dati fino alla loro scadenza.</p>
+
+<h3>Notifiche delle sfide (facoltative)</h3>
+<p>Se attivi le notifiche delle sfide (la prima volta che mandi o accetti una
+sfida, oppure da <em>Impostazioni › Notifiche delle sfide</em>), ti avvisiamo
+quando un amico accetta una tua sfida e com'è andata la sua partita, e quando
+comincia una sfida che hai accettato. Non sono possibili se al primo avvio hai
+indicato di avere meno di 13 anni. Per mandarle:</p>
+<ul>
+  <li>Google Firebase Cloud Messaging (Google Ireland Limited, responsabile del
+      trattamento) assegna all'app un identificativo dell'installazione
+      (Firebase Installation ID), che non è legato al tuo nome né al tuo
+      account Google;</li>
+  <li>quando condividi una sfida, l'app invia al server di EcoShift il codice
+      della sfida, questo identificativo e la lingua dell'app; il server crea
+      un riferimento casuale che va nel link della sfida;</li>
+  <li>quando un amico accetta la sfida o finisce la partita, il server manda la
+      notifica tramite Firebase: testi fissi con il livello e i punteggi, mai
+      nomi.</li>
+</ul>
+<p>Il server conserva ogni sfida con il suo identificativo per 30 giorni, poi
+la cancella, e non salva gli indirizzi IP. Le copie di sicurezza giornaliere,
+conservate per 14 giorni, possono contenerla fino alla loro scadenza. Se
+disattivi le notifiche, il server cancella subito le tue sfide e l'app chiede a
+Firebase di eliminare l'identificativo. La base giuridica è l'esecuzione del
+servizio che chiedi attivandole (art. 6.1.b GDPR). Google tratta questi dati
+secondo le sue regole
+(<a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a>)
+e può trattarli anche fuori dall'Unione europea, con le garanzie previste dal
+GDPR.</p>
 
 <h3>Link e pagine delle sfide</h3>
 <p>Le pagine che si aprono dai link condivisi (per chi non ha ancora il
@@ -114,21 +149,23 @@ il tuo consenso. Sicurezza e prevenzione delle frodi: il legittimo interesse.</p
 <p>Al primo avvio l'app chiede l'età. Se indichi di avere meno di 13 anni, le
 richieste di annunci vengono contrassegnate come destinate a minori: solo
 annunci non personalizzati e adatti a un pubblico di bambini. Inoltre il Derby
-delle città non viene proposto e il gioco non invia nulla al proprio
-server.</p>
+delle città e le notifiche delle sfide non vengono proposti e il gioco non
+invia nulla al proprio server.</p>
 
 <h3>Conservazione</h3>
 <p>I dati di gioco restano sul telefono finché non li azzeri o non disinstalli
 l'app. I dati del Derby restano sul server finché non esci dal Derby, e al
 massimo 13 mesi dall'ultima partita; nelle copie di sicurezza, al massimo 14
-giorni in più. I dati raccolti da Google sono conservati
+giorni in più. Le sfide con le notifiche restano sul server al massimo 30
+giorni, o finché non disattivi le notifiche; nelle copie di sicurezza, al
+massimo 14 giorni in più. I dati raccolti da Google sono conservati
 secondo le sue regole.</p>
 
 <h3>I tuoi diritti</h3>
 <p>Puoi chiedere accesso, rettifica, cancellazione e limitazione dei dati,
 opporti al trattamento e revocare il consenso, scrivendo all'indirizzo qui
-sopra. A parte i dati del Derby, se partecipi, noi non conserviamo dati che ti
-riguardano: per quelli pubblicitari ti indirizzeremo a Google. Hai anche diritto di proporre reclamo al Garante per
+sopra. A parte i dati del Derby e delle sfide con le notifiche, se li usi, noi
+non conserviamo dati che ti riguardano: per quelli pubblicitari ti indirizzeremo a Google. Hai anche diritto di proporre reclamo al Garante per
 la protezione dei dati personali
 (<a href="https://www.garanteprivacy.it">garanteprivacy.it</a>).</p>
 
@@ -151,14 +188,19 @@ itself. On your phone it only stores your game progress (cleared levels,
 stars, coins, lives, buildings, missions and the Cities of the day you
 played) and your preferences. This data is not sent to us or anyone else:
 you can erase it at any time with “Reset progress” in the game settings, or
-by uninstalling the app. The only exception is the Derby of the cities, if
-you choose to take part (see below).</p>
+by uninstalling the app. The only exceptions are the Derby of the cities, if
+you choose to take part, and the challenge notifications, if you turn them on
+(see below).</p>
 
 <h3>Sharing and challenges</h3>
 <p>When you share a result, a challenge to a friend or the postcard of your
 city, the text or picture goes to the app you choose (WhatsApp, Telegram and
 the others) through Android sharing: EcoShift receives nothing. A challenge
 code only holds the level, the seed of the game, the score and the stars.</p>
+<p>If the challenge you receive was sent with notifications on, its link also
+holds a random reference. When you accept it and when you finish the game, the
+app tells the EcoShift server, with your score and stars, so that your friend
+gets a notification. Nothing else about you is sent.</p>
 
 <h3>Derby of the cities (optional)</h3>
 <p>The Derby ranks towns, regions and countries by their results in the City
@@ -185,6 +227,33 @@ delete my data</em>: the server deletes the code, the team and the results at
 once. If you do not play for 13 months, your Derby data is deleted
 automatically. The server's daily backup copies, kept for 14 days, may contain
 this data until they expire.</p>
+
+<h3>Challenge notifications (optional)</h3>
+<p>If you turn on the challenge notifications (the first time you send or
+accept a challenge, or in <em>Settings › Challenge notifications</em>), we let
+you know when a friend accepts your challenge and how their game went, and
+when a challenge you accepted starts. They are not available if you said you
+are under 13 on first launch. To send them:</p>
+<ul>
+  <li>Google Firebase Cloud Messaging (Google Ireland Limited, as processor)
+      gives the app an installation identifier (Firebase Installation ID),
+      which is not tied to your name or your Google account;</li>
+  <li>when you share a challenge, the app sends the EcoShift server the
+      challenge code, this identifier and the language of the app; the server
+      makes a random reference that goes in the link of the challenge;</li>
+  <li>when a friend accepts the challenge or finishes the game, the server
+      sends the notification through Firebase: fixed texts with the level and
+      the scores, never names.</li>
+</ul>
+<p>The server keeps each challenge with its identifier for 30 days, then
+deletes it, and does not store IP addresses. The daily backup copies, kept for
+14 days, may contain it until they expire. If you turn the notifications off,
+the server deletes your challenges at once and the app asks Firebase to delete
+the identifier. The legal basis is providing the service you ask for by turning
+them on (Art. 6(1)(b) GDPR). Google processes this data according to its own
+rules (<a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a>)
+and may process it outside the European Union, with the safeguards required by
+the GDPR.</p>
 
 <h3>Links and challenge pages</h3>
 <p>The pages that open from shared links (for people who do not have the game
@@ -223,20 +292,22 @@ and fraud prevention: legitimate interest.</p>
 <h3>Children</h3>
 <p>On first launch the app asks for your age. If you say you are under 13,
 ad requests are tagged as child-directed: only non-personalized ads suitable
-for children. The Derby of the cities is not offered either, and the game
-sends nothing to its own server.</p>
+for children. The Derby of the cities and the challenge notifications are not
+offered either, and the game sends nothing to its own server.</p>
 
 <h3>Retention</h3>
 <p>Game data stays on your phone until you reset it or uninstall the app.
 Derby data stays on the server until you leave the Derby, and at most 13
-months after your last game; in the backup copies, at most 14 more days. Data
+months after your last game; in the backup copies, at most 14 more days.
+Challenges with notifications stay on the server at most 30 days, or until you
+turn the notifications off; in the backup copies, at most 14 more days. Data
 collected by Google is kept according to Google's rules.</p>
 
 <h3>Your rights</h3>
 <p>You can request access, correction, erasure and restriction of your data,
 object to processing and withdraw your consent by writing to the address
-above. Apart from the Derby data, if you take part, we keep no data about
-you: for advertising data we will refer you to Google. You can also lodge a complaint with your data protection authority
+above. Apart from the Derby data and the challenges with notifications, if you
+use them, we keep no data about you: for advertising data we will refer you to Google. You can also lodge a complaint with your data protection authority
 (in Italy: <a href="https://www.garanteprivacy.it">garanteprivacy.it</a>).</p>
 
 <h3>Changes</h3>
